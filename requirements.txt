@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+starlette
+pydantic
+python-dotenv
+python-multipart==0.0.20
+itsdangerous==2.2.0
+
+# Google / Gmail API
+google_api_python_client
+google_auth_oauthlib
+google-generativeai==0.8.5
+
+# Database
+pyodbc
+pymssql
+
+# Security / caching / pubsub
+redis
+
+# Utils
+Requests
+httpx
+python_dateutil
+pytz
+tzdata
+beautifulsoup4
+websockets
+APScheduler

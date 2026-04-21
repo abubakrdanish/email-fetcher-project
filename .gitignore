@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Environment / secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+credentials.json
+service-account-key.json
+google-services.json
+client_secret*.json
+client_secrets*.json
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Data / dumps
+data/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache / temp
+cache/
+*.bak
